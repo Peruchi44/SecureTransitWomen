@@ -1,4 +1,4 @@
-# STW — Safe Transit Women
+# STW — Secure Transit Women
 
 **Women-only Mobility-as-a-Service (MaaS) platform powered by offline edge biometrics, female-led operations, and privacy-by-design architecture.**
 
